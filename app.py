@@ -51,8 +51,8 @@ h1, h2, h3 {
 """, unsafe_allow_html=True)
 
 # PROJECT PATHS
-BASE_DIR = Path(__file__).resolve().parent.parent
-MODEL_PATH = BASE_DIR / "03_models" / "01_student_performance_model.pkl"
+BASE_DIR = Path(__file__).resolve().parent
+MODEL_PATH = BASE_DIR /  "01_student_performance_model.pkl"
 CSV_PATH = BASE_DIR / "student_records.csv"
 
 # LOAD MODEL
